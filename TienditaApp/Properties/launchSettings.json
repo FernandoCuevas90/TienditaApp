@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TienditaApp": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.dbmdl
+*.bak
+*.Backup
+*.tmp
+
+# Build results
+*.exe
+*.dll
+*.pdb
+
+# Others
+[Tt]humbs.db
+[Dd]esktop.ini
